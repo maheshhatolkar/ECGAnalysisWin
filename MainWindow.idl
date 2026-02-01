@@ -1,0 +1,13 @@
+namespace ECGAnalysisWin
+{
+    [default_interface]
+    runtimeclass MainWindow : Microsoft.UI.Xaml.Window
+    {
+        MainWindow();
+        void LoadImageButton_Click(Object sender, Microsoft.UI.Xaml.RoutedEventArgs e);
+        void AnalyzeButton_Click(Object sender, Microsoft.UI.Xaml.RoutedEventArgs e);
+        void ExportCSVButton_Click(Object sender, Microsoft.UI.Xaml.RoutedEventArgs e);
+        void ExportJSONButton_Click(Object sender, Microsoft.UI.Xaml.RoutedEventArgs e);
+        void ClearButton_Click(Object sender, Microsoft.UI.Xaml.RoutedEventArgs e);
+    }
+}
